@@ -6,7 +6,7 @@ I turn curious ideas into practical software, from the first line of code to the
 
 ## What I work with
 
-`Java` `JavaScript` `C` `React` `Node.js` `Express` `MongoDB` `Tailwind CSS` `Linux` `Figma` `Postman`
+`Python` `Java` `JavaScript` `C` `React` `Node.js` `Express` `MongoDB` 
 
 ## Find me
 
